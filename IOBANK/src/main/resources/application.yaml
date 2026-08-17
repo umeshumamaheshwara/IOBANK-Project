@@ -56,6 +56,10 @@ jackson:
   serialization:
     write-dates-as-timestamps: false
 
+jwt:
+  secret: MyVeryStrongSecretKeyForIOBankApplication2026!
+  expiration: 86400000
+
 # For local dev quick start, uncomment and adjust:
 # spring:
 #   datasource:

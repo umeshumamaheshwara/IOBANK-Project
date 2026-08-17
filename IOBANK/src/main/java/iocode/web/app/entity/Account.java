@@ -43,7 +43,6 @@ public class Account {
     @UpdateTimestamp
     private Instant updatedAt;
 
-
     @ManyToOne
     @JoinColumn(name = "owner_id")
     private User owner;

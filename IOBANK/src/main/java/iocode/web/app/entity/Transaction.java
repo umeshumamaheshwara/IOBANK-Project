@@ -20,13 +20,11 @@ public class Transaction {
 
     @Id
     @GeneratedValue(strategy = GenerationType.UUID)
-    private String  txid;
+    private String txid;
 
     private BigDecimal amount;
 
     private BigDecimal txFee;
-
-
 
     private String sender;
 
@@ -43,15 +41,15 @@ public class Transaction {
     private Type type;
 
     @ManyToOne
-    @JoinColumn(name="card_id")
+    @JoinColumn(name = "card_id")
     private Card card;
 
     @ManyToOne
-    @JoinColumn(name="owner_id")
+    @JoinColumn(name = "owner_id")
     private User owner;
 
     @ManyToOne
-    @JoinColumn(name="account_id")
+    @JoinColumn(name = "account_id")
     private Account account;
 
 
