@@ -26,6 +26,9 @@ public class Card {
     @Column(nullable = false, unique = true)
     private long cardNumber;
 
+    @Version
+    private Long version;
+
     private String cardHolder;
     private BigDecimal balance;
 
